@@ -10,11 +10,13 @@
 | SNo. |    Name     | Institute |
 | :--: | :---------: | :-------: |
 |  1   | Siya Sushil |   NITK    |
+|  2   |     Vismaya M Kumar      |   NITK    |
+|  3   |     Akshaya      |   NITK    |
+|  4   | Anusha B Salian  |   NITK    |
 
 ### Content Developers:
 
 | SNo. |       Name       | Institute |
 | :--: | :--------------: | :-------: |
 |  1   | Sibeesh Padiyoor |   NITK    |
-|  2   |     Akshaya      |   NITK    |
-|  3   | Anusha B Salian  |   NITK    |
+
